@@ -1,0 +1,73 @@
+{
+  "product_details_model": {
+    "price_type": "Normal",
+    "id": 16742,
+    "name": "گوشی موبایل سامسونگ مدل گلکسی S24 FE ظرفیت 256 گیگابایت رم 8 گیگابایت - ویتنام",
+    "name_en": "Samsung Galaxy S24 FE Vietnam 256GB/8GB RAM",
+    "se_name": "gsp-16742/گوشی-موبایل-سامسونگ-مدل-گلکسی-s24-fe-ظرفیت-256-گیگابایت-رم-8-گیگابایت-ویتنام",
+    "stock_availability_type": "InStock",
+    "product_price": {
+      "price_value": 234000000,
+      "old_price_value": null,
+      "installment_price_value": 241020000,
+      "vendor_name": "گوشی\u200cشاپ"
+    },
+    "product_attributes": [
+      {
+        "id": 25004,
+        "name": "Color",
+        "values": [
+          {
+            "id": 43582,
+            "name": "خاکستری",
+            "display_name": "خاکستری (Gray)",
+            "is_pre_selected": false
+          },
+          {
+            "id": 43645,
+            "name": "ذغالی",
+            "display_name": "خاکستری تیره (Graphite)",
+            "is_pre_selected": true
+          }
+        ]
+      },
+      {
+        "id": 25005,
+        "name": "Guarantee",
+        "values": [
+          {
+            "id": 42501,
+            "name": "گارانتی 18 ماهه شرکتی",
+            "display_name": null,
+            "is_pre_selected": true
+          }
+        ]
+      }
+    ],
+    "product_specification_model": {
+      "groups": [
+        {
+          "name": "حافظه",
+          "attributes": [
+            {
+              "name": "حافظه داخلی",
+              "values": [
+                {
+                  "value_raw": "256 گیگابایت"
+                }
+              ]
+            },
+            {
+              "name": "حافظه اجرایی (RAM)",
+              "values": [
+                {
+                  "value_raw": "8 گیگابایت"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

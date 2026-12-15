@@ -1,0 +1,87 @@
+[
+  {
+    "attributes": [
+      {
+        "id": 25004,
+        "value_ids": [
+          42496
+        ]
+      },
+      {
+        "id": 25005,
+        "value_ids": [
+          42501
+        ]
+      }
+    ],
+    "in_stock": false
+  },
+  {
+    "attributes": [
+      {
+        "id": 25004,
+        "value_ids": [
+          42498
+        ]
+      },
+      {
+        "id": 25005,
+        "value_ids": [
+          42501
+        ]
+      }
+    ],
+    "in_stock": false
+  },
+  {
+    "attributes": [
+      {
+        "id": 25004,
+        "value_ids": [
+          43582
+        ]
+      },
+      {
+        "id": 25005,
+        "value_ids": [
+          42501
+        ]
+      }
+    ],
+    "in_stock": true
+  },
+  {
+    "attributes": [
+      {
+        "id": 25004,
+        "value_ids": [
+          43644
+        ]
+      },
+      {
+        "id": 25005,
+        "value_ids": [
+          42501
+        ]
+      }
+    ],
+    "in_stock": false
+  },
+  {
+    "attributes": [
+      {
+        "id": 25004,
+        "value_ids": [
+          43645
+        ]
+      },
+      {
+        "id": 25005,
+        "value_ids": [
+          42501
+        ]
+      }
+    ],
+    "in_stock": true
+  }
+]

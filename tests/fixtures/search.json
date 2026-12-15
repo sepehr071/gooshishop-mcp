@@ -1,0 +1,85 @@
+{
+  "success": true,
+  "result": {
+    "PageNumber": 1,
+    "PageSize": 30,
+    "TotalPages": 16,
+    "TotalHits": 473,
+    "InStock": true,
+    "OrderBy": "Default",
+    "AvailablePriceFilter": {
+      "From": 60000,
+      "To": 38406977000
+    },
+    "Products": [
+      {
+        "Id": 16742,
+        "Name": "گوشی موبایل سامسونگ مدل گلکسی S24 FE ظرفیت 256 گیگابایت رم 8 گیگابایت - ویتنام",
+        "NameEn": "Samsung Galaxy S24 FE Vietnam 256GB/8GB RAM",
+        "SeName": "gsp-16742/گوشی-موبایل-سامسونگ-مدل-گلکسی-s24-fe-ظرفیت-256-گیگابایت-رم-8-گیگابایت-ویتنام",
+        "StockAvailabilityType": "InStock",
+        "ProductPrice": {
+          "PriceValue": 234000000,
+          "OldPriceValue": null,
+          "InstallmentPriceValue": 241020000
+        }
+      },
+      {
+        "Id": 18705,
+        "Name": "گوشی موبایل سامسونگ مدل گلکسی A56 5G ظرفیت 256 گیگابایت رم 8 گیگابایت - ویتنام",
+        "NameEn": "Samsung Galaxy A56 5G Vietnam 256GB/8GB RAM",
+        "SeName": "gsp-18705/گوشی-موبایل-سامسونگ-مدل-گلکسی-a56-ظرفیت-256-گیگابایت-رم-8-گیگابایت-ویتنام",
+        "StockAvailabilityType": "InStock",
+        "ProductPrice": {
+          "PriceValue": 152774000,
+          "OldPriceValue": null,
+          "InstallmentPriceValue": 155770000
+        }
+      }
+    ],
+    "Facets": [
+      {
+        "PersianName": "دسته\u200cبندی",
+        "EnglishName": "category",
+        "Values": [
+          {
+            "PersianValue": "لوازم جانبی موبایل",
+            "EnglishValue": "mobile_accessories",
+            "Count": 381
+          },
+          {
+            "PersianValue": "قاب گوشی",
+            "EnglishValue": "backcover",
+            "Count": 340
+          },
+          {
+            "PersianValue": "گوشی موبایل",
+            "EnglishValue": "mobile",
+            "Count": 53
+          }
+        ]
+      },
+      {
+        "PersianName": "حافظه داخلی",
+        "EnglishName": "internalmemory",
+        "Values": [
+          {
+            "PersianValue": "256 گیگابایت",
+            "EnglishValue": "256gb",
+            "Count": 27
+          },
+          {
+            "PersianValue": "128 گیگابایت",
+            "EnglishValue": "128gb",
+            "Count": 25
+          },
+          {
+            "PersianValue": "64 گیگابایت",
+            "EnglishValue": "64gb",
+            "Count": 10
+          }
+        ]
+      }
+    ]
+  }
+}

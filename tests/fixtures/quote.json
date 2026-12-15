@@ -1,0 +1,22 @@
+{
+  "success": true,
+  "result": {
+    "stock_availability_type": "InStock",
+    "sale_methods": [
+      {
+        "sale_method_type": "Installment",
+        "vendor_name": "اعتباری",
+        "final_price": 241020000,
+        "allowed": true,
+        "is_buy_box_winner": true
+      },
+      {
+        "sale_method_type": "Cash",
+        "vendor_name": "کارون آرام",
+        "final_price": 237556000,
+        "allowed": true,
+        "is_buy_box_winner": true
+      }
+    ]
+  }
+}
